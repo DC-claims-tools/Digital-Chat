@@ -1,0 +1,422 @@
+GLASS COVERAGE FAQ | DIGITAL CHAT
+Customer-facing canned responses | Date-of-loss-first edition
+
+======================================================================
+01. INITIAL RESPONSE — ESTABLISH THE DATE OF LOSS BEFORE COVERAGE REVIEW
+======================================================================
+
+01.01 | Universal opening — customer asks about coverage for damage that has occurred
+
+I understand, and I'd be happy to look into this for you. To better answer your question, could you please confirm the date the damage occurred? Coverage and deductibles can change over time, so I want to make sure I'm reviewing the coverage that was in place when this happened.
+
+01.02 | Short universal opening — date of damage not provided
+
+I'd be happy to check that for you. Could you please confirm when the damage occurred? This will help me review the coverage you had at the time and provide you with accurate information.
+
+01.03 | Rock chip or cracked windshield — initial empathetic response
+
+I'm sorry to hear about the damage to your windshield. I'd be happy to check what coverage may be available. Could you please confirm the date this happened so I can review the coverage that was in place at the time?
+
+01.04 | Customer asks if a deductible applies before providing the date
+
+I understand you'd like to know whether you'll have to pay a deductible. Could you please confirm the date the windshield was damaged? I'd like to check the deductible that was applicable at the time of the incident.
+
+01.05 | Customer wants information only and does not want to open a claim
+
+Absolutely, I can help clarify your coverage without opening a claim. To make sure I provide you with the correct information, could you please confirm the date the damage occurred?
+
+01.06 | Customer provided the date — acknowledge and verify coverage
+
+Thank you for confirming the date. Please allow me a moment to review the coverage, deductible and any glass coverage restrictions that were in effect at the time of the incident.
+
+01.07 | Customer says it happened today or yesterday — clarify if needed
+
+Thank you for letting me know. Just to confirm, did the damage occur on {{date_of_loss}}?
+
+01.08 | Customer cannot remember the exact date
+
+I understand that you may not remember the exact date. Do you recall approximately when the damage occurred, or when you first noticed it? This will help me determine which policy period we may need to review.
+
+01.09 | Customer noticed the crack today but does not know when it occurred
+
+Thank you for clarifying. Do you recall when the windshield was last undamaged, or whether anything may have caused the crack before you noticed it? I want to make sure we don't assume the damage occurred today if it may have happened earlier.
+
+01.10 | Customer gives an approximate date that overlaps a policy change
+
+Thank you for sharing that. There was a change to your policy around that time, so the actual date of the damage may affect the coverage or deductible that applies. Is there anything that could help narrow down when the damage occurred?
+
+01.11 | Customer asks why the date matters
+
+That's a good question. Your coverage and deductible may have changed since the damage occurred. We need to refer to the policy that was in effect on the date of the incident rather than simply looking at your coverage today.
+
+01.12 | Customer renewed or changed the policy since the damage occurred
+
+Thank you for letting me know. I'll review the policy as it was on the date the damage occurred, since a renewal or coverage change after the incident may not reflect the coverage that applies to this damage.
+
+01.13 | Date confirmed — cause or type of glass not provided
+
+Thank you for confirming the date. Could you also let me know how the glass was damaged and which window was affected? This will help me determine how your coverage may apply.
+
+01.14 | Multiple insured vehicles — affected vehicle not identified
+
+Thank you for confirming when this happened. Could you please confirm which vehicle was damaged so I can review the correct coverage?
+
+01.15 | Original chip later developed into a crack — date clarification
+
+I understand the damage has worsened. Could you please confirm when the original chip occurred and when you noticed it had developed into a crack? This will help us review the circumstances and the applicable coverage.
+
+01.16 | Date of loss cannot be established — no definitive coverage answer yet
+
+I appreciate the information you've shared. Since we're unable to establish when the damage occurred, I'm not able to confirm which coverage or deductible would apply at this point. We may need to review the circumstances further before confirming coverage.
+
+01.17 | Customer asks a hypothetical question — no damage has occurred
+
+I'd be happy to explain how your glass coverage works. Just to confirm, has any damage already occurred, or are you asking how your coverage would work if something happened in the future?
+
+01.18 | Customer confirms this is a hypothetical question only
+
+Thank you for clarifying. I can explain the coverage currently in place for your vehicle. Please keep in mind that if damage occurs in the future, the applicable coverage, deductible and any restrictions will be based on the policy in effect at that time.
+
+======================================================================
+02. GENERAL GLASS COVERAGE — AFTER DATE, VEHICLE AND COVERAGE REVIEW
+======================================================================
+
+02.01 | Universal response — covered windshield damage, date and cause confirmed
+
+Thank you for confirming the details. Based on the coverage in place on the date the damage occurred, this type of windshield damage would fall under your {{coverage}} coverage, which has a deductible of {{deductible}}. If the windshield can be repaired without replacement, your deductible will not apply. If a full replacement is required, the deductible will apply.
+
+To proceed, please contact Uniban, our specialized glass claims service, at 1-866-446-7303. They're available Monday to Friday, 8 AM to 10 PM AST, and Saturday, 9 AM to 6 PM AST. They are closed on Sundays.
+
+02.02 | Rock chip — Comprehensive coverage confirmed on date of loss
+
+Thank you for your patience. I've reviewed the coverage that was in place when the rock chip occurred. This type of damage would fall under your Comprehensive coverage, with a deductible of {{deductible}}. However, if the windshield can be repaired without replacement, your deductible will not apply. If it needs to be replaced, your full deductible will apply.
+
+To proceed, please contact Uniban, our specialized glass claims service, at 1-866-446-7303. They're available Monday to Friday, 8 AM to 10 PM AST, and Saturday, 9 AM to 6 PM AST. They are closed on Sundays.
+
+02.03 | Rock chip — All Perils coverage confirmed on date of loss
+
+Thank you for your patience. Based on the policy in effect when the rock chip occurred, this type of damage would fall under your All Perils coverage, with a deductible of {{deductible}}. If the windshield can be repaired without replacement, you won't have to pay your deductible. If a full replacement is required, the full deductible will apply.
+
+To proceed, please contact Uniban, our specialized glass claims service, at 1-866-446-7303. They're available Monday to Friday, 8 AM to 10 PM AST, and Saturday, 9 AM to 6 PM AST. They are closed on Sundays.
+
+02.04 | General glass inquiry — date and circumstances not yet provided
+
+I'd be happy to look into this for you. Could you please confirm the date the damage occurred so I can review the coverage in place at the time?
+
+02.05 | After date clarification — cause of damage unknown
+
+I understand it may be difficult to tell what caused the crack. Do you recall anything striking the windshield, such as a rock or debris, or did the crack appear without any known cause?
+
+02.06 | Customer has a small chip and wants to know if insurance can help
+
+Based on the coverage in place when the damage occurred, the rock chip would fall under your {{coverage}} coverage. If the windshield can be repaired without replacement, your deductible will not apply. Uniban can help determine whether a repair is possible.
+
+02.07 | Customer has a large crack and thinks the entire windshield needs replacing
+
+I understand your concern. The {{coverage}} deductible that was in place when the damage occurred is {{deductible}}. If the windshield requires a full replacement for this covered loss, that deductible will apply. Uniban can help determine whether a repair or replacement is needed.
+
+02.08 | Customer wants coverage information only, not to start a claim
+
+Of course. Based on the policy in effect when the damage occurred, your {{coverage}} coverage would apply, subject to the policy terms. The deductible is {{deductible}}, but it will not apply if the windshield can be repaired without replacement. If you decide to proceed, Uniban can assist you at 1-866-446-7303.
+
+02.09 | Customer wants to know if glass coverage is separate from Comprehensive
+
+For the damage you've described, coverage would fall under the {{coverage}} coverage that was in effect at the time of the incident. The applicable deductible is {{deductible}}, unless the windshield can be repaired without replacement.
+
+02.10 | Side or rear window — covered cause and standard Uniban referral confirmed
+
+Based on the circumstances you've described and the policy in effect when the damage occurred, the damage to your {{glass_type}} would fall under your {{coverage}} coverage, with a deductible of {{deductible}}. Uniban can confirm the next steps for the damaged window.
+
+======================================================================
+03. DEDUCTIBLE, REPAIR AND REPLACEMENT — AFTER COVERAGE REVIEW
+======================================================================
+
+03.01 | Customer asks how much their glass deductible is
+
+The deductible under your {{coverage}} coverage on the date of the incident was {{deductible}}. For covered windshield damage, this deductible will not apply if the windshield can be repaired without replacement. If a full replacement is required, the deductible will apply.
+
+03.02 | Customer asks whether windshield chip repair is free
+
+If the damage is covered under your policy and the windshield can be repaired without replacement, your deductible will not apply. Uniban can assess the damage and determine whether the windshield is repairable.
+
+03.03 | Customer asks why a deductible applies to replacement but not repair
+
+For covered windshield damage, the deductible is waived when the windshield can be repaired without replacement. However, if a full replacement is required, the applicable deductible under your Comprehensive or All Perils coverage will apply.
+
+03.04 | Customer asks whether a small chip automatically qualifies for no deductible
+
+The deductible is based on whether the windshield can be repaired without replacement, rather than simply on the size of the chip. Uniban can assess the damage and determine which option is suitable. If a repair is possible and the loss is covered, your deductible will not apply.
+
+03.05 | Customer asks what happens if windshield breaks during repair
+
+That's a good question. If the windshield breaks during the repair process and needs to be replaced, your full applicable deductible of {{deductible}} will apply.
+
+03.06 | Customer asks for a deductible waiver on a windshield replacement
+
+I understand that replacing a windshield can be costly. For this covered loss, the deductible is waived only when the windshield can be repaired without replacement. If a full replacement is required, the applicable deductible of {{deductible}} will apply.
+
+03.07 | Customer is upset about paying a deductible for something outside their control
+
+I understand your frustration, especially when the damage was caused by something outside your control. For this type of covered loss, the deductible is based on the coverage and whether a replacement is required. If the windshield can be repaired without replacement, you won't have to pay your deductible.
+
+03.08 | Customer says the replacement costs less than their deductible
+
+If the windshield needs to be replaced and the eligible replacement cost is less than your deductible, the cost would generally be your responsibility. If the windshield can be repaired instead, your deductible would not apply for a covered loss. You may wish to discuss the available options with Uniban before deciding how to proceed.
+
+03.09 | Customer asks whether they need to know if the glass is repairable before calling
+
+Not at all. You don't need to determine whether the windshield needs to be repaired or replaced before contacting Uniban. Their team can assist with assessing the damage and explaining the available options.
+
+======================================================================
+04. UNIBAN — GLASS CLAIMS REFERRAL
+======================================================================
+
+04.01 | Standard referral to Uniban
+
+Our glass claims are generally handled by our specialized glass claims service, Uniban. They can assist you with starting your glass claim and the next steps for repair or replacement. You can reach them directly at 1-866-446-7303.
+
+04.02 | Universal referral with phone number and business hours
+
+To proceed with your glass claim, please contact Uniban directly at 1-866-446-7303. Their team specializes in handling glass claims and can assist you with the next steps.
+
+Their hours of operation are Monday to Friday, 8 AM to 10 PM AST, and Saturday, 9 AM to 6 PM AST. They are closed on Sundays.
+
+04.03 | Customer asks who Uniban is
+
+Uniban is our third-party service provider that specializes in handling auto glass claims, including windshield repairs and replacements. They can assist you with your glass claim and guide you through the repair or replacement process.
+
+04.04 | Customer asks why they need to call Uniban instead of TD Insurance
+
+I understand you were expecting to complete this through our chat. We work with Uniban, a specialized glass claims service provider, to handle most auto glass claims. Their team can assist directly with your glass claim and the appropriate repair or replacement arrangements.
+
+04.05 | Customer asks if we can open the standard rock-chip claim through chat
+
+I appreciate that you were hoping to complete everything through chat. For this type of glass damage, Uniban is the team responsible for handling your claim. Please contact them directly at 1-866-446-7303, and they'll be able to assist you with the next steps.
+
+04.06 | Customer asks for Uniban's hours only
+
+Uniban is available Monday to Friday from 8 AM to 10 PM AST and Saturday from 9 AM to 6 PM AST. They are closed on Sundays. Their phone number is 1-866-446-7303.
+
+04.07 | Customer contacts chat outside Uniban's business hours
+
+I'm sorry that Uniban is currently outside its regular business hours. You can reach them at 1-866-446-7303 when they reopen. Their hours are Monday to Friday, 8 AM to 10 PM AST, and Saturday, 9 AM to 6 PM AST. They are closed on Sundays.
+
+04.08 | Customer asks whether Uniban is open on Sunday
+
+Uniban is closed on Sundays. You can reach them on Monday from 8 AM AST at 1-866-446-7303, subject to any changes to their regular operating hours.
+
+04.09 | Customer asks whether Uniban has its own glass repair shops
+
+Uniban operates through several auto glass repair banners, including VitroPlus, UniglassPlus, Star Auto Glass, Go Glass and Docteur du Parebrise. Their team can assist you in determining the available options for your location.
+
+04.10 | Customer asks whether they can choose their own glass repair shop
+
+I understand you may already have a glass repair shop in mind. I would recommend discussing your preferred shop with Uniban before authorizing any work, so they can explain the applicable claim process and requirements.
+
+04.11 | Customer is concerned about driving with a damaged windshield
+
+Your safety is the priority. If the damage obstructs your visibility or you're concerned the vehicle may be unsafe to drive, please avoid driving it. Could you let me know whether the vehicle is currently in a safe location and whether you need towing assistance?
+
+======================================================================
+05. NO APPLICABLE GLASS COVERAGE / RESTRICTED COVERAGE — AFTER DATE-OF-LOSS REVIEW
+======================================================================
+
+05.01 | No applicable coverage — universal response after date-of-loss review
+
+Thank you for your patience while I reviewed the policy that was in place when the damage occurred. Unfortunately, based on the coverage in effect at that time and the circumstances you've described, there is no applicable coverage for this glass damage. This means the repair or replacement cost would be your responsibility. I understand this may not be the answer you were hoping for.
+
+05.02 | Rock chip — no applicable Comprehensive or All Perils coverage on date of loss
+
+I've reviewed the coverage that was in place on the date your windshield was damaged. Unfortunately, your policy did not include coverage that would respond to a rock chip at that time. This means the cost of repairing or replacing the windshield would be your responsibility. I'm sorry this isn't the outcome you were hoping for.
+
+05.03 | Customer has a glass restriction endorsement and rock chip is excluded
+
+I've reviewed the policy that was in effect when the damage occurred. It included a glass coverage restriction that limits the types of glass damage insured. Unfortunately, damage caused by a rock chip is not covered under that restriction, so the repair or replacement cost would be your responsibility.
+
+05.04 | Endorsement 13C — rock chip excluded (Atlantic, Quebec or Ontario)
+
+The policy in effect on the date of the incident included Endorsement 13C, which restricts coverage for glass damage to certain types of losses. Unfortunately, a rock chip is not covered under this endorsement. I understand this may be disappointing, but the repair or replacement cost would be your responsibility.
+
+05.05 | Endorsement 13D — rock chip excluded (Western region)
+
+The policy in effect when the damage occurred included Endorsement 13D, which limits coverage for glass damage to certain causes. Unfortunately, a rock chip affecting your windshield is not covered under this endorsement, so the repair or replacement cost would be your responsibility.
+
+05.06 | Customer asks why glass damage is not covered despite having Comprehensive
+
+I understand why this would be confusing. Although Comprehensive coverage was in place when the damage occurred, the policy also included a glass coverage restriction. That restriction limits which causes of glass damage are insured. Based on the circumstances you've described, this particular damage is not covered.
+
+05.07 | Customer asks what is covered under restricted glass coverage
+
+The glass restriction in effect at the time of the incident limits coverage to certain causes of loss, such as fire, lightning, hail, windstorm, theft or attempted theft. Coverage for vandalism depends on the endorsement and region. Damage caused by rocks is not included under this restriction.
+
+05.08 | Customer asks whether vandalism is covered under Endorsement 13C — Atlantic or Quebec
+
+The policy in effect on the date of the incident included Endorsement 13C, which excludes vandalism-related glass damage in your region. Because the incident involves vandalism, we would need to handle it through our claims department for review.
+
+05.09 | Customer asks whether vandalism is covered under Endorsement 13C — Ontario
+
+The policy in effect on the date of the incident included Endorsement 13C, which includes coverage for vandalism-related damage to vehicle windows in Ontario. As this incident involves vandalism, we would handle it through our claims department for review.
+
+05.10 | Customer asks whether vandalism is covered under Endorsement 13D — Western region
+
+Under Endorsement 13D, which was in effect when the damage occurred, vandalism coverage for glass applies to side and rear windows, but not the windshield. As the incident involves vandalism, we would handle it through our claims department to review the circumstances and applicable coverage.
+
+05.11 | Customer asks if hail damage is covered under a glass restriction
+
+Hail is one of the specified perils included under your glass coverage restriction. Based on the cause of damage you've described, coverage may be available, subject to the applicable policy terms and deductible.
+
+05.12 | Customer asks whether damage from temperature changes is covered under a glass restriction
+
+The glass coverage restriction in place when the damage occurred does not include damage caused by temperature changes. If the damage occurred solely because of a change in temperature, it would not be covered under that restricted glass coverage.
+
+05.13 | Customer asks whether unknown glass breakage is covered under a glass restriction
+
+The glass restriction in effect when the damage occurred limits coverage to specific causes of loss. Glass that shatters for an unknown reason is not included under this restriction. If additional information about the cause becomes available, we can review whether it changes how the coverage applies.
+
+05.14 | Customer asks if the no-deductible repair rule still applies without coverage
+
+The deductible waiver applies to eligible windshield repairs that are covered under the policy. Since the damage you've described is not covered, the waiver would not apply in this situation, and the repair cost would be your responsibility.
+
+05.15 | Customer asks if coverage can be added now to cover the existing chip
+
+I understand you'd like to explore your options. Any coverage added to your policy now would not apply retroactively to damage that has already occurred. If you would like to discuss adding coverage for future incidents, I can connect you with our Client Advice Center.
+
+05.16 | Customer wants to remove a glass restriction or change the deductible
+
+Our Client Advice Center can review your policy and discuss the options available for changing your coverage or deductible going forward. Any changes would not alter the coverage that was in place when this damage occurred. I'd be happy to connect you with them.
+
+05.17 | Customer disagrees with the lack of coverage
+
+I understand this is frustrating, and I appreciate you sharing your concerns. Based on the coverage in place when the damage occurred and the circumstances you've provided, there is no applicable coverage for this type of glass damage. If you'd like a formal claim review, we can discuss the appropriate next steps.
+
+05.18 | Coverage was added after the date of loss
+
+I understand you now have {{coverage}} coverage. However, it was added after the date your windshield was damaged. We need to use the coverage in place when the damage occurred, and unfortunately, there was no applicable coverage for the rock chip at that time.
+
+05.19 | Coverage was removed after the date of loss — coverage at time of damage confirmed
+
+Although you no longer carry {{coverage}} coverage, it was in effect when the damage occurred. Based on the circumstances you've described and the policy in place at the time, this type of damage would fall under that coverage, with a deductible of {{deductible}}. If the windshield can be repaired without replacement, the deductible will not apply.
+
+05.20 | Deductible changed after date of loss
+
+I understand why the amount may look different from the deductible you see on your policy today. Your deductible at the time of the damage was {{deductible}}, which is the amount applicable to a covered windshield replacement for this incident. If the windshield can be repaired without replacement, the deductible will not apply.
+
+05.21 | Glass restriction was in effect when damage occurred but has since been removed
+
+I understand that the glass restriction is no longer on your policy. However, it was in effect when the rock chip occurred, so the coverage for this incident is based on that restriction. Unfortunately, the rock chip is not covered under the policy that was in effect at the time.
+
+======================================================================
+06. OEM WINDSHIELD / ENDORSEMENT 43 — AFTER DATE-OF-LOSS REVIEW
+======================================================================
+
+06.01 | Customer asks whether the replacement will be original manufacturer glass
+
+Eligibility for an Original Equipment Manufacturer (OEM) windshield depends on your policy and the age of your vehicle. Uniban can review the applicable replacement options and confirm what is available for your claim.
+
+06.02 | Customer does not have Endorsement 43 — vehicle is two years old or older
+
+I've reviewed the policy in effect on the date of the loss, and it did not include Endorsement 43. Under the glass claims guidelines, OEM windshield replacement is not included without this endorsement when the vehicle is two years old or older. Uniban can confirm the replacement options available for your vehicle.
+
+06.03 | Customer does not have Endorsement 43 — vehicle is less than two years old
+
+Although the policy in effect at the time of the loss did not include Endorsement 43, vehicles less than two years old may be eligible for OEM windshield replacement under our glass claims guidelines. Uniban can confirm the applicable replacement options.
+
+06.04 | Customer has Endorsement 43 and asks about OEM glass
+
+I can confirm that Endorsement 43 was included in the policy in effect on the date of the loss. Uniban can review this endorsement along with your claim and confirm the OEM windshield replacement options available to you.
+
+======================================================================
+07. CUSTOMER HAS ALREADY PAID FOR GLASS REPAIRS
+======================================================================
+
+07.01 | Customer has completed and paid for glass repairs — reimbursement inquiry
+
+Since you've already paid for the glass repair, you can submit your invoice for review by our glass claims team. For this type of completed glass repair, you don't need to open a new claim through this chat. Please email a copy of your invoice to glass@tdinsurance.com, along with the required information. The team will review the coverage that was in place when the damage occurred.
+
+07.02 | Follow-up — information required for invoice submission
+
+When submitting your invoice, please include your policy number, current mailing address, best contact phone number, cause of damage, date of loss, and the year, make and model of the vehicle.
+
+Please include a copy of the actual glass repair invoice, rather than a payment receipt, so the team has the information needed to review your request.
+
+07.03 | Customer asks for all available invoice submission methods
+
+You can submit your glass repair invoice using any of the following methods:
+
+Email: glass@tdinsurance.com
+Fax: 1-866-926-9469
+Mail: 420 Rothesay Avenue, Saint John, NB E2J 2C4
+
+07.04 | Customer only has a credit card, debit or online payment receipt
+
+I understand. Unfortunately, a payment receipt alone is not sufficient for the glass claim review. Please contact the glass repair company and request a copy of the actual repair invoice, which you can then submit to our glass claims team.
+
+07.05 | Customer asks whether reimbursement is guaranteed
+
+Your invoice will need to be reviewed against the coverage in place at the time of the loss, including any applicable deductible or restrictions. I wouldn't want to promise a reimbursement amount before that review is completed.
+
+======================================================================
+08. GLASS DAMAGE THAT REQUIRES A DIFFERENT CLAIMS PROCESS
+======================================================================
+
+08.01 | Glass damage caused by collision
+
+I'm sorry to hear about the accident. Since the glass damage resulted from a collision, we would need to handle this through our claims department rather than referring it directly to Uniban. I'd be happy to assist you with the next steps and review the applicable coverage.
+
+08.02 | Glass damage caused by vandalism, theft or attempted theft
+
+I'm sorry this happened to you. Since the glass damage resulted from {{cause_of_loss}}, we would need to handle the incident through our claims department. I can assist you with the claim and review how your policy coverage may apply.
+
+08.03 | Customer reports another party may be responsible for the glass damage
+
+Thank you for explaining what happened. Since there may be another party responsible for the damage, we would need to review the circumstances through our claims department rather than referring you directly to Uniban.
+
+08.04 | Customer requires towing or rental assistance in addition to glass repairs
+
+I understand you also need {{service}} because of the glass damage. I'll review the coverage in effect on the date of the incident. If the appropriate coverage is available, we can handle the claim through our claims department and assist with the applicable arrangements.
+
+08.05 | Glass damage to a rental vehicle
+
+Thank you for clarifying that the damaged windshield belongs to a rental vehicle. This type of incident needs to be reviewed through our claims department rather than the standard Uniban glass claim process. I can assist you with starting that review.
+
+08.06 | Customer has damage to sunroof glass only
+
+Uniban can assist with sunroof glass replacement for most vehicle makes and models, provided there is no damage to the sunroof frame or motor assembly. You can reach them at 1-866-446-7303 to discuss the damage and determine the next steps.
+
+08.07 | Customer reports damage to the sunroof frame or motor
+
+Thank you for clarifying. Since the damage may involve more than the sunroof glass itself, we would need to review the circumstances and determine the appropriate claims process before referring you for glass replacement.
+
+08.08 | Uniban has referred the customer back to TD Insurance for sunroof damage
+
+I'm sorry you've had to contact us again. Since Uniban has referred you back to our claims department, I can assist you with opening the claim and reviewing the available coverage.
+
+======================================================================
+09. COVERAGE REVIEW / GENERAL CLOSING RESPONSES
+======================================================================
+
+09.01 | Need to check coverage before answering
+
+Thank you for confirming the date of the incident. Please allow me a moment to review the policy in effect at that time, including the applicable deductible and any glass coverage restrictions, so I can provide you with accurate information.
+
+09.02 | Cause of damage or applicability of coverage is uncertain
+
+I want to make sure I provide you with accurate information. Coverage for glass damage depends on the cause of the damage and the coverage and endorsements in place at the time of the loss. We may need to review the circumstances further before confirming how your policy applies.
+
+09.03 | Customer asks if a glass claim will increase their premium
+
+I understand you'd like to know the potential impact before deciding whether to proceed. I'm unable to confirm how a claim may affect your future premium, as that depends on several factors. Our Client Advice Center can assist with questions about your policy and premiums.
+
+09.04 | Customer is undecided about proceeding
+
+Of course, you can take some time to consider your options. If you decide to proceed with this covered windshield damage, Uniban can assist you directly at 1-866-446-7303.
+
+09.05 | Closing after providing coverage and Uniban information
+
+I hope this helps clarify your glass coverage and the next steps. Is there anything else regarding the damage or your coverage that I can assist you with today?
+
+09.06 | Closing after explaining no applicable coverage
+
+I understand this may not be the outcome you were hoping for. If you have any other questions about the coverage we've discussed, I'd be happy to help clarify them for you.
+
+END OF GLASS COVERAGE FAQ
