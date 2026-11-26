@@ -1,0 +1,328 @@
+HOME CLAIMS | DIGITAL CHAT FAQ
+Customer-facing responses | General inquiries and non-binding coverage discussions
+
+======================================================================
+01. OPENING THE CONVERSATION AND VERIFYING COVERAGE
+======================================================================
+
+01.01 | Universal opening – customer asks whether damage is covered
+I understand why you'd want to know whether this would be covered before deciding what to do. To better answer your question, could you please confirm the date the damage occurred? This will help me review the coverage that was in place at the time, as coverage and deductibles can change.
+
+01.02 | Date of loss is unknown
+That's okay if you're unsure of the exact date. Could you let me know when you first noticed the damage and whether you have an approximate idea of when it may have started? This will help me understand the situation better.
+
+01.03 | Coverage question without an actual incident
+I'd be happy to help you understand your coverage. Just to clarify, are you asking about a situation that has already occurred, or would you like to understand how your policy may respond if something like this happens in the future?
+
+01.04 | Date confirmed – reviewing policy
+Thank you for confirming. Please allow me a moment to review the coverage, deductible and any relevant endorsements that were in place at the time of the incident.
+
+01.05 | Determining which insured property is involved
+Thank you for explaining what happened. Could you please confirm which insured property the damage occurred at? I want to ensure I'm reviewing the correct policy.
+
+01.06 | Asking for the circumstances
+I'm sorry to hear about the damage. Could you briefly tell me what happened and what part of the property was affected? This will help me identify the coverage that may be relevant to your situation.
+
+01.07 | Customer only wants information, not a claim
+Of course. I understand you'd like to explore your options before making a decision. We can review the information available without opening a claim at this point. Any information I provide about how your policy may respond would be preliminary and non-binding.
+
+01.08 | Coverage changed since the incident
+I understand why that may be confusing. We need to consider the policy terms and coverage in effect when the loss occurred, rather than relying solely on your current coverage. A Claims Advisor would review the circumstances and confirm which policy terms apply.
+
+======================================================================
+02. GENERAL COVERAGE AND CLAIMS ADVISOR AUTHORITY
+======================================================================
+
+02.01 | Universal response – relevant coverage appears to be on the policy
+Based on my review, {{coverage}} was included on your policy at the time of the incident and may be relevant to the damage you've described. However, this is preliminary, non-binding information. A Claims Advisor would need to review the circumstances, policy terms and any applicable exclusions before confirming whether the loss is covered.
+
+02.02 | Universal response – customer wants a definitive yes or no
+I completely understand wanting a clear answer, especially when unexpected expenses are involved. As your initial point of contact, I can review the coverage information available to me, but I'm unable to make a final coverage decision. If you'd like to have this incident formally assessed, we can open a claim and a Claims Advisor will review the circumstances and confirm how your policy responds.
+
+02.03 | No relevant optional coverage appears on the policy
+I've reviewed the coverage in effect on the date you provided, and I don't see {{coverage}} listed on your policy. Based on the information available, this particular coverage does not appear to be available. This isn't a final decision on the loss itself, as a Claims Advisor would need to review the circumstances to determine whether any other coverage may apply.
+
+02.04 | An exclusion or restriction may apply
+I understand this may not be the answer you were hoping for. There appears to be a policy restriction that may be relevant to this type of damage. I don't want to give you an inaccurate or premature coverage decision, so a Claims Advisor would need to review the details of the loss and the applicable policy wording before confirming the outcome.
+
+02.05 | Customer asks why they pay for insurance if this may not be covered
+I understand how frustrating that can feel, particularly when you're dealing with an unexpected expense and were counting on your insurance for support. Home insurance responds to losses according to the coverage, limits, conditions and exclusions of the policy. I'd like to help you understand the options available rather than give you an answer that may not accurately reflect your situation.
+
+02.06 | Customer asks for a written guarantee of coverage
+I understand you'd like something in writing before committing to repairs. I'm unable to guarantee coverage at this initial stage. If a claim is opened, your Claims Advisor can review the circumstances and discuss the coverage decision and any applicable conditions with you directly.
+
+02.07 | Contractor says insurance will cover it
+I appreciate you sharing what the contractor advised. While their assessment can be helpful in identifying the cause and extent of the damage, coverage must be determined under your insurance policy. A Claims Advisor would review their findings along with the other details of the loss before confirming coverage.
+
+02.08 | Customer has several possible causes of damage
+Thank you for sharing those details. Since there may be more than one contributing cause, I wouldn't want to assume which coverage applies. A Claims Advisor can review the circumstances, including any inspection findings, to determine how your policy may respond.
+
+======================================================================
+03. DEDUCTIBLES, CLAIM HISTORY AND FUTURE POLICY IMPACT
+======================================================================
+
+03.01 | Customer asks what their deductible is
+Based on the policy in effect on the date of the incident, the deductible shown for {{coverage}} is {{deductible}}. If this coverage applies and you proceed with a covered claim, that deductible would generally be your responsibility. Your Claims Advisor will confirm the applicable coverage and deductible once the loss has been reviewed.
+
+03.02 | Customer asks what a deductible means
+A deductible is the portion of a covered loss that you're responsible for under your policy. If you proceed with a covered claim, the applicable deductible is generally deducted from the amount payable or otherwise collected as part of the settlement. Your Claims Advisor can explain how it would be applied in your particular situation.
+
+03.03 | Customer asks if they must pay just to open a claim
+There is no deductible payment required simply to open a claim. If the loss is covered and you proceed with the claim, the applicable deductible would generally be your responsibility. Please keep in mind that once a claim is opened, it will remain on your claims record even if you later decide not to proceed with it.
+
+03.04 | Universal pre-claim disclosure – customer is deciding whether to file
+I understand you'd like to know what opening a claim could mean before making a decision. Once a claim is opened, it will remain on your claims record even if you later decide not to proceed or no payment is issued. This may be considered by Underwriting and could affect your future premiums, eligibility or policy terms. If the loss is covered and you proceed, the applicable deductible would generally be your responsibility. I'm unable to confirm what the future policy impact would be, but I want you to have this information before deciding.
+
+03.05 | Customer asks if premiums will increase
+I understand this is an important consideration. A claim may affect your future premium and policy, but I'm unable to confirm whether there would be an increase or how much it might be. That depends on factors assessed by Underwriting. Even if you decide not to proceed after opening a claim, it will remain on your claims record and may be considered in future policy reviews.
+
+03.06 | Customer asks whether a withdrawn or unpaid claim counts
+Once a claim is opened, it remains on your claims record, even if you withdraw it, it is closed without payment or you decide to handle the repairs yourself. Whether and how it affects your policy or premium is determined through Underwriting's review.
+
+03.07 | Customer asks if a claim can be deleted
+I understand why you'd want to know whether opening a claim can be reversed. You can discuss not proceeding with your Claims Advisor, but the claim itself will remain on your claims record. Closing a claim without payment does not remove the record of the claim having been opened.
+
+03.08 | Customer asks if insurance will pay when damage costs less than the deductible
+If the total eligible amount of a covered loss does not exceed the applicable deductible, there would generally be no claim payment. It may be helpful to obtain an estimate if it's safe to do so. Please remember that opening a claim still creates a claims record, regardless of whether a payment is issued.
+
+03.09 | Customer asks if filing a claim is worth it
+I understand you'd like to make the most practical decision. You may wish to consider the estimated cost of repairs, the applicable deductible, the extent of the damage and the potential future policy impact. I'm unable to make that decision on your behalf or predict what Underwriting may decide, but I'm happy to explain the information available to help you make an informed choice.
+
+03.10 | Customer wants deductible waived
+I understand that an unexpected deductible can be difficult to manage. I'm unable to waive or change a deductible through chat. Your Claims Advisor can review the policy terms and the circumstances of the loss to confirm which deductible applies and whether any policy provision affects its application.
+
+03.11 | Customer asks whether the deductible must be paid upfront
+You don't need to pay a deductible simply to report a loss. If you proceed with a covered claim, how and when the deductible is applied can depend on the settlement and repair arrangements. Your Claims Advisor can explain the process for your particular claim.
+
+03.12 | Multiple damaged items or more than one incident
+Whether one or more deductibles apply can depend on whether the damage resulted from the same occurrence, the applicable coverages and the policy terms. A Claims Advisor would review the details to determine how the losses and deductibles should be handled.
+
+03.13 | Customer has claim forgiveness or claims-free discount
+I understand you'd like to know whether this would protect your premium or discount. The effect of a claim on any claims-free discount, forgiveness feature or future policy terms depends on the conditions of your policy and Underwriting's review. I can connect you with our Client Advice Centre to discuss the policy feature, although they may not be able to predict the future impact of a particular claim.
+
+======================================================================
+04. WATER DAMAGE, PLUMBING AND SEWER BACKUP
+======================================================================
+
+04.01 | Exterior water service pipe – universal response
+I understand why you'd want to confirm whether the exterior water service pipe is covered before committing to potentially costly repairs. Coverage can depend on the type of pipe, the location and cause of the damage, the applicable policy terms and any relevant endorsements. As your initial point of contact, I can review the coverage information available, but I can't confirm whether the pipe repair itself would be covered. If you'd like, we can open a claim so a Claims Advisor can review the circumstances and confirm how your policy responds. If the loss is covered and you decide to proceed, the applicable deductible would generally be your responsibility.
+
+04.02 | Exterior water service pipe – follow-up before opening the claim
+Before we proceed, I also want to make sure you're aware that once a claim is opened, it will remain on your claims record even if you later decide not to proceed. It may be considered by Underwriting and could affect your future premium or policy. If you're comfortable proceeding, you can start the claim through the TD Insurance app, or I'd be happy to assist you with opening it right here in chat, whichever you prefer.
+
+04.03 | Customer needs an immediate answer before a plumber excavates
+I understand the urgency, especially if the plumber needs your approval before starting work. I'm unable to authorize repairs or guarantee reimbursement at this stage. If you haven't already, consider asking the plumber for a written assessment explaining the cause, location and estimated cost of the damage. A Claims Advisor can review that information if you choose to open a claim. Please don't delay any work needed to address an immediate safety concern or prevent further damage.
+
+04.04 | Service line endorsement is listed on the policy
+I can see {{coverage}} listed on the policy in effect on the date of loss. It may be relevant to the service line damage you've described, but the presence of the coverage doesn't automatically mean the entire repair will be covered. A Claims Advisor would need to review the cause, ownership and location of the affected line, along with the policy terms and limits, before confirming coverage.
+
+04.05 | Service line endorsement is not listed
+I've reviewed the policy in effect at the time, and I don't see a separate service line coverage endorsement listed. I understand this is concerning given the potential repair costs. I can't confirm whether another part of your policy may respond to the circumstances, but you have the option of opening a claim for a Claims Advisor to assess the loss.
+
+04.06 | City or municipality may own the damaged pipe
+I understand you're trying to determine who is responsible for the repair. Responsibility for the line can depend on its location, ownership and local utility arrangements. You may wish to contact your municipality or utility provider to confirm which portion is your responsibility. A Claims Advisor can review any resulting insured loss under your policy if you choose to report a claim.
+
+04.07 | Burst pipe inside the home
+I'm sorry you're dealing with this. A sudden escape of water from plumbing may be relevant to your home insurance, depending on the circumstances and policy terms. The resulting water damage and the cost of repairing the pipe itself may be treated differently. A Claims Advisor would need to review the cause and extent of the damage to confirm coverage.
+
+04.08 | Slow leak or seepage over time
+I understand that water damage isn't always discovered immediately. Coverage for gradual leakage or seepage can differ from coverage for a sudden and accidental escape of water. A Claims Advisor would need to review when the damage may have started, what caused it and the applicable policy wording before making a determination.
+
+04.09 | Sewer backup into the basement
+I'm sorry this has happened. Sewer backup can be subject to specific coverage, limits and deductibles, depending on your policy. I'll review the coverage in effect on the date of the incident, but a Claims Advisor would need to confirm the cause of the backup and how the policy responds.
+
+04.10 | Surface water, heavy rain or overland flooding
+I understand how overwhelming water entering your home can be. Coverage can depend on how the water entered the property and whether any relevant water damage or overland water coverage was in effect. I'll help you review the information on your policy, but a Claims Advisor must assess the circumstances before confirming coverage.
+
+04.11 | Groundwater or water through the foundation
+Water entering through a foundation, basement wall or the ground can be treated differently from water escaping from plumbing. The source and route of entry are important in determining coverage. A Claims Advisor would need to review those details and your policy terms before confirming whether the damage is covered.
+
+04.12 | Sump pump failure or power outage
+I'm sorry to hear about the water damage. Whether your policy responds may depend on the cause of the sump pump failure, how the water entered the home and the applicable coverage. The cost of replacing the pump and the resulting water damage may also be assessed separately.
+
+04.13 | Water heater, dishwasher or washing machine leak
+I understand how disruptive that can be. There may be a distinction between the cost of repairing or replacing the malfunctioning appliance and the damage caused by the escaping water. A Claims Advisor would review both aspects of the incident under your policy before confirming coverage.
+
+04.14 | Frozen pipes
+I'm sorry you're dealing with this. Frozen pipe losses can involve specific policy conditions, including how the property was occupied, heated or maintained at the time. A Claims Advisor would need to review those circumstances and the resulting damage before confirming how your policy responds.
+
+04.15 | Elevated water bill due to a leak
+I understand the unexpected increase in your water bill can add to the financial impact of a leak. Whether that expense is eligible is a separate question from coverage for physical property damage. A Claims Advisor would need to assess the expense and applicable policy terms before confirming whether it can be considered.
+
+======================================================================
+05. OTHER COMMON HOME LOSS AND PROPERTY QUESTIONS
+======================================================================
+
+05.01 | Roof damaged by wind or hail
+I'm sorry to hear about the roof damage. Wind or hail damage may be covered depending on the policy in effect and the cause and condition of the damage. A Claims Advisor would need to assess whether the damage resulted from the reported event and determine what repairs may be eligible.
+
+05.02 | Roof leaks without a known storm event
+I understand why you'd be concerned about water entering through the roof. Coverage may depend on what caused the roof to leak, rather than the presence of water damage alone. A Claims Advisor would need to review the circumstances, including any existing deterioration or damage, before confirming coverage.
+
+05.03 | Fallen tree damages the home, fence or garage
+I'm sorry this has happened. Coverage may depend on what caused the tree to fall, what insured property was damaged and any applicable limits. The cost of repairing damaged property and the cost of removing the tree may be treated separately under your policy.
+
+05.04 | Fallen tree has not damaged insured property
+I understand you'd like to know whether insurance can help with the cost of removing the tree. Tree removal without damage to insured property may be subject to different conditions or limitations. I can't confirm reimbursement at this stage, but a Claims Advisor can assess the circumstances if you choose to report the incident.
+
+05.05 | Fire or smoke damage
+I'm very sorry you're dealing with this. Your safety is the priority. If there is an active fire, smoke or any concern about re-entering the property, please contact emergency services and follow their guidance. Once you're safe, I can assist you with reporting the loss so a Claims Advisor can review the damage, coverage and available next steps.
+
+05.06 | Electrical damage or power surge
+I understand how frustrating it is when electrical equipment is unexpectedly damaged. Coverage can depend on the source of the electrical event, the property affected and applicable policy provisions. A Claims Advisor may need to review an electrician's or technician's findings before confirming whether the damage is covered.
+
+05.07 | Food spoiled during a power outage
+I'm sorry about the food you've lost. Coverage for spoiled refrigerated or frozen food can depend on the cause of the outage, the policy wording, any applicable limits and the deductible. If it's safe, you may wish to keep a list or photos of the affected items. Please dispose of unsafe food rather than keeping it for an inspection.
+
+05.08 | Theft or break-in
+I'm sorry this happened to you. If there is any immediate safety concern, please contact emergency services. If the theft hasn't already been reported to police, please do so. A Claims Advisor can review the circumstances, the stolen or damaged property and any applicable coverage or limits.
+
+05.09 | Jewellery, cash, bicycles or other valuables
+Some categories of belongings may be subject to specific limits or conditions, particularly depending on how the loss occurred and whether additional coverage was purchased. I can review the coverage information available, but a Claims Advisor would need to confirm the applicable limit and eligible settlement for the items involved.
+
+05.10 | Personal belongings stolen away from home
+I understand you may be wondering whether your home insurance can respond even though the incident happened elsewhere. Some policies may extend personal property coverage away from the insured premises, subject to terms, limits and exclusions. A Claims Advisor would need to review the location and circumstances of the loss before confirming coverage.
+
+05.11 | Lost or accidentally damaged personal belongings
+I understand how upsetting it can be to lose or accidentally damage something valuable. Coverage depends on the type of property, how the loss occurred and the specific coverage in effect. A Claims Advisor would need to review the details rather than assume that all accidental losses are covered.
+
+05.12 | Broken window, patio door or other residential glass
+I'm sorry to hear about the damage. Coverage for residential glass can depend on the cause of the breakage, the property involved and the applicable policy terms. A Claims Advisor would assess the incident and confirm whether coverage and a deductible apply.
+
+05.13 | Fence, deck, shed or detached garage damage
+Damage to structures outside the main dwelling may be subject to separate coverage provisions or limits. Whether the damage is covered also depends on the cause of the loss. A Claims Advisor can review the affected structure and policy terms if you choose to report the incident.
+
+05.14 | Foundation cracking, settling or structural movement
+I understand why structural damage would be concerning. Coverage may depend on what caused the movement or cracking and whether it resulted from an insured event. Wear, deterioration, settling and other causes may be subject to exclusions. A Claims Advisor would need to review the circumstances and any available assessment.
+
+05.15 | Mould or rot discovered in the home
+I'm sorry you're dealing with this. Coverage for mould or rot may depend on the underlying cause, the timing of the damage and the policy's conditions or exclusions. A Claims Advisor would need to assess the loss before confirming whether any remediation or resulting damage may be covered.
+
+05.16 | Pest, rodent or insect damage
+I understand how frustrating this can be. Damage caused by pests, rodents or insects may be subject to policy exclusions, and the circumstances of any resulting damage can also be relevant. I can help review the available information, but a Claims Advisor would need to make any formal coverage determination.
+
+05.17 | Appliance, furnace or equipment breakdown without other damage
+I understand the replacement cost can be significant. A mechanical breakdown or an appliance reaching the end of its useful life may be treated differently from damage caused by an insured event. If you have any separate equipment breakdown coverage, a Claims Advisor can review whether it is relevant to what occurred.
+
+05.18 | Contractor workmanship or renovations caused damage
+I understand your concern, especially if you've already paid for the work. Faulty workmanship and any resulting damage may be assessed differently under your policy. A Claims Advisor can review the circumstances, including whether another party may be responsible and whether any coverage applies.
+
+05.19 | Damage caused by a neighbour or another party
+I understand why you would expect the responsible party to address the damage. Responsibility and insurance coverage are separate considerations. If you open a claim under your own policy, a Claims Advisor can review coverage and whether there may be an opportunity to recover costs from another party. A recovery or deductible reimbursement cannot be guaranteed.
+
+05.20 | Condominium unit damage or building deductible assessment
+I understand that condo losses can be especially confusing when more than one insurance policy is involved. Responsibility may depend on the condominium corporation's documents, its insurance arrangements, your own policy and the circumstances of the incident. If available, please keep any correspondence or assessment notices from the corporation for your Claims Advisor to review.
+
+05.21 | Tenant's belongings or landlord's building damage
+Coverage for your personal belongings, the building itself and your potential liability can be different, depending on whether you're insured as a tenant, homeowner or landlord. A Claims Advisor can review your role, the damaged property and the circumstances to determine how your policy may respond.
+
+05.22 | Someone injured on the property or alleges the insured caused damage
+I'm sorry to hear about the incident. If anyone requires immediate medical assistance, please contact emergency services. Your policy may contain liability coverage, but a Claims Advisor would need to review the circumstances before confirming coverage or responsibility. Please retain any correspondence or demands you receive and avoid making commitments about payment or responsibility before speaking with your advisor.
+
+======================================================================
+06. REPAIRS, EMERGENCY SERVICES AND CLAIM EXPENSES
+======================================================================
+
+06.01 | Active water leak or unsafe property
+I'm sorry you're dealing with this. If it's safe to do so, please take reasonable steps to prevent further damage, such as shutting off the water supply. If there is standing water near electrical equipment, a gas concern or structural danger, please stay away and contact the appropriate emergency service or qualified professional. Your safety comes first.
+
+06.02 | Can I start repairs before reporting the claim?
+I understand you may need to act quickly. Please take reasonable and safe steps to prevent further damage. Where practical, document the damage and retain invoices or estimates before permanent repairs begin. If you choose to open a claim, your Claims Advisor can discuss the repair process and what may be eligible. I can't authorize costs or guarantee reimbursement through this initial chat.
+
+06.03 | Can I use my own contractor?
+I understand you may already have a contractor you trust. Please discuss your preferred contractor with your Claims Advisor before authorizing permanent repairs where possible. They can explain any assessment, estimate or approval requirements and how eligible repair costs would be handled under your claim.
+
+06.04 | Does insurance cover emergency plumber or restoration expenses?
+I understand these expenses can add up quickly. Whether emergency plumbing, cleanup, drying or restoration costs are eligible depends on the cause of loss and your policy terms. Please retain an itemized invoice and any documentation of the work performed. Your Claims Advisor can review those costs if a claim is opened.
+
+06.05 | Customer already paid for home repairs
+I understand you've already arranged and paid for the work. You can still report the incident for review, but reimbursement isn't guaranteed. Please retain the itemized invoices, photos, reports and proof of payment you have available. A Claims Advisor would assess the circumstances and eligible costs under your policy.
+
+06.06 | Customer asks if an inspection or estimate is required
+An inspection, estimate or professional report may be helpful in identifying the cause and extent of the damage. The information required can vary depending on the loss. If a claim is opened, your Claims Advisor can confirm what documentation or assessment is needed and discuss the next steps with you.
+
+06.07 | Customer asks if they need receipts for damaged belongings
+If you have receipts, photos, model numbers or other documents showing ownership and the condition of the items, please retain them. I understand not everyone keeps receipts for everything. Your Claims Advisor can explain what alternative information may be considered and how your belongings will be assessed.
+
+06.08 | Customer asks if damaged property can be discarded
+If it's safe and practical, please take photos and keep a record of damaged items before disposing of them. Where possible, retain the items until your Claims Advisor provides guidance. However, please don't keep anything that presents a health or safety hazard.
+
+06.09 | Customer cannot stay in the home
+I'm sorry you're dealing with the possibility of being displaced from your home. If the property is unsafe, please prioritize finding a safe place to stay. Additional Living Expenses coverage may help with eligible extra costs following a covered loss, subject to policy terms and limits. A Claims Advisor can assess eligibility and discuss arrangements with you. Please retain receipts for any necessary expenses.
+
+06.10 | Hotel, meals, temporary rental or pet boarding expenses
+I understand you may need to make arrangements quickly. Whether temporary accommodation, additional meals or other expenses qualify depends on your coverage, the circumstances of the loss and the applicable limits. Please retain itemized receipts, and discuss arrangements with your Claims Advisor as soon as possible. I can't guarantee reimbursement at this stage.
+
+06.11 | Customer asks for replacement cost versus depreciated value
+I understand you'd like to know how the amount payable would be calculated. Replacement cost and actual cash value are different settlement methods, and the applicable method may depend on your policy and the property involved. A Claims Advisor can explain the valuation and any replacement requirements once the damage has been assessed.
+
+06.12 | Customer wants a cash settlement instead of repairs
+I understand you may prefer to manage the repairs yourself. Settlement options can depend on the coverage, the type of damage and any applicable policy conditions. Your Claims Advisor can discuss whether a cash settlement is available and how the amount would be determined.
+
+06.13 | Customer asks how long the claim or repairs will take
+I understand you'd like to plan around the repairs and return to your normal routine as soon as possible. The timing can vary depending on the extent of the damage, required assessments, coverage review and contractor availability. Your Claims Advisor can provide more specific information as the claim progresses.
+
+======================================================================
+07. CLIENT ADVICE CENTRE (CAC) TRANSFERS AND POLICY QUESTIONS
+======================================================================
+
+07.01 | Universal transfer – complex policy or coverage question
+I want to make sure you receive the most accurate information. Our team assists with claims, while our Client Advice Centre specializes in policy coverage, endorsements and policy changes. Since your question relates to the interpretation or details of your policy, I'd be happy to connect you with a representative who can discuss those with you in more detail. Would you like me to transfer you?
+
+07.02 | Clarifying CAC versus Claims Advisor
+Our Client Advice Centre can explain what coverage is included in your policy and the applicable terms, while a Claims Advisor determines how that coverage applies to an actual loss. If you're looking for a formal coverage decision on the damage you've described, that would require a claim to be opened and reviewed by a Claims Advisor.
+
+07.03 | Customer asks if CAC can confirm coverage before opening a claim
+I understand you'd prefer to have certainty before creating a claims record. Our Client Advice Centre can help explain your policy wording, coverage and endorsements in more detail. However, they wouldn't be able to make a binding coverage decision for a specific incident without a claims assessment. I'm happy to connect you with them if you'd like to discuss the policy itself first.
+
+07.04 | Customer asks to add water or service line coverage
+I'd be happy to connect you with our Client Advice Centre to discuss whether this coverage is available for your property, what it includes and the cost of adding it. Please keep in mind that adding coverage now would not make it retroactively applicable to damage that occurred before the coverage became effective.
+
+07.05 | Customer asks to reduce the deductible after damage occurred
+I understand why you'd like to explore a lower deductible given the repair costs. Our Client Advice Centre can discuss deductible options for future coverage. Changing the deductible now would not retroactively change the deductible applicable to an incident that has already occurred.
+
+07.06 | Customer asks about premium increase, billing, renewal or cancellation
+I understand you'd like to know how this affects your policy or payments. Our Client Advice Centre is best positioned to review your premium, billing, renewal or policy options. I'd be happy to transfer you so they can assist, although a future underwriting decision or premium change may not be something they can predict in advance.
+
+07.07 | Customer received a policy or underwriting notice after a claim
+I understand receiving a notice like that can be concerning. Our Client Advice Centre can review the policy notice with you and discuss the available options. If the notice relates to the handling or outcome of your claim, your Claims Advisor can address the claim-specific details separately. Would you like me to connect you with our Client Advice Centre regarding the notice?
+
+07.08 | Customer declines transfer to CAC
+Of course. I understand you may prefer to keep the conversation here. I'm happy to help with the claims-related information available to me. For a detailed policy explanation or changes to your coverage, our Client Advice Centre would be the appropriate team, and we can arrange a transfer if you change your mind.
+
+======================================================================
+08. OPENING A NEW CLAIM AND HELPING THE CUSTOMER DECIDE
+======================================================================
+
+08.01 | Universal offer to open a claim
+If you'd like to have the damage formally assessed, I'd be happy to help you open a claim. You can start it through the TD Insurance app at your convenience, or I can assist you with opening it right here in chat. Both are options, so please feel free to choose whichever works best for you.
+
+08.02 | Customer wants to proceed but has not received the pre-claim disclosure
+Absolutely, I can help with that. Before we proceed, I want to make sure you're aware that once the claim is opened, it will remain on your claims record even if you later decide not to pursue it. It may affect your future premium or policy, depending on Underwriting's review. If the loss is covered and you proceed, the applicable deductible would generally be your responsibility. Are you comfortable proceeding with opening the claim?
+
+08.03 | Customer has acknowledged the disclosure and prefers chat
+Thank you for confirming. I'd be happy to assist you with opening the claim here. The intake involves gathering some information about the incident and affected property. Are you currently in a safe place and able to continue with me through chat?
+
+08.04 | Customer prefers the TD Insurance app
+Of course. You can sign in to the TD Insurance app and use the claims section to start reporting the incident. Please keep any confirmation or claim number you receive. If you have difficulty completing the process, you can reconnect with us and we'll be happy to assist.
+
+08.05 | Customer wants to speak directly to a Claims Advisor without filing
+I understand you'd like to speak with someone who can assess the coverage before deciding. A Claims Advisor would need an actual claim to review the incident and make a coverage determination. If you'd prefer to discuss the policy wording first without opening a claim, I can offer a transfer to our Client Advice Centre. If you'd like a formal assessment of this loss, I can help you get the claim started.
+
+08.06 | Customer wants an estimate before making a decision
+That is completely understandable. If it's safe and practical, you may wish to obtain an estimate to better understand the potential repair costs. Please keep in mind that an estimate alone doesn't establish insurance coverage, and a Claims Advisor may require additional information if you later decide to open a claim.
+
+08.07 | Customer wants to wait before filing
+Of course. I understand you'd like some time to consider your options. Please keep in mind that your policy may contain requirements regarding prompt notice and preventing further damage, so I wouldn't want you to delay reporting a loss in a way that could affect your rights under the policy. If you decide to proceed, you can report it through the TD Insurance app or reconnect with us for assistance.
+
+08.08 | Customer is worried opening a claim will commit them to repairs
+Opening a claim allows the incident to be reviewed; it doesn't mean you have to automatically authorize repairs or accept a settlement. You can discuss your options with your Claims Advisor. However, the claim will remain on your claims record even if you later decide not to proceed, and it may be considered by Underwriting.
+
+08.09 | Customer is upset about having to open a claim to obtain a definitive answer
+I understand why that feels frustrating. You're trying to make an informed decision, and the potential impact of creating a claims record is an important consideration. I wish I could give you a definitive answer based on the initial information, but a coverage decision requires a review of the circumstances and policy terms by a Claims Advisor. I can still help you understand the information available and your options before you decide.
+
+08.10 | Customer decides not to open a claim
+Of course, I respect your decision. I appreciate you taking the time to review your options with me. If you decide to report the incident later, please keep the policy's reporting requirements in mind. You're welcome to start a claim through the TD Insurance app or reconnect with us, and we'll be happy to assist you.
+
+08.11 | Universal closing after a preliminary coverage discussion
+I'm glad I could help you understand the information available and the options you have. Just to clarify, the coverage information we've discussed is preliminary and non-binding, and a Claims Advisor would need to assess the loss to confirm coverage. Is there anything else about the claims process I can help clarify for you today?
