@@ -1,0 +1,55 @@
+/**
+ * DIGITAL CHAT | RESPONSE LIBRARY
+ * Greetings, review messages, survey invitations and closings
+ * Format: JavaScript ES module
+ * Survey invitations are voluntary and subject to internal guidelines.
+ */
+
+export const chatResponses = {
+  greetings: {
+    // Warm and professional
+    standard: `Hello! Thank you for contacting TD Insurance. You've reached Claims Response Operations. My name is Namisha, and I'll be happy to assist you today. May I start by confirming your full name, please?`,
+
+    // Conversational
+    conversational: `Hello! Welcome to TD Insurance Claims Response Operations. My name is Namisha, and I'll be assisting you today. To get us started, could you please confirm your full name?`,
+
+    // Friendly and approachable
+    friendly: `Hi there! Thank you for reaching out to TD Insurance. My name is Namisha from Claims Response Operations, and I'm here to help. May I please have your full name to get started?`,
+  },
+
+  surveys: {
+    // While reviewing information
+    reviewing: `Thank you for your patience while I review your information. Just a quick heads-up, there will be a short survey at the end of our conversation. If you have a moment to share your feedback, it would be greatly appreciated.`,
+
+    // Natural and personable
+    personable: `While I'm reviewing your information, I'd also like to let you know that you'll have an opportunity to share feedback about your chat experience through a short survey at the end of our conversation. Your feedback is always appreciated.`,
+
+    // Explain how to access the survey without pressuring the customer
+    beforeDisconnect: `Thank you for your patience. While I'm looking into this for you, I'd like to mention that a short feedback survey will be available when we wrap up our conversation, should you wish to share your experience.`,
+
+    // Before reviewing information
+    beforeReview: `Please allow me a few moments to review this for you. In the meantime, I'd like to let you know that a brief survey will be available at the end of our chat. Your feedback helps us continue improving the service we provide.`,
+
+    // Short and subtle
+    brief: `I'm reviewing that for you now. Just a quick note, you'll have an opportunity to share feedback through a short survey at the end of our chat, should you wish to do so.`,
+  },
+
+  transitions: {
+    // Before providing the resolution
+    reviewComplete: `Thank you for giving me the time to look into this for you. I've completed my review and will share my findings with you. Before we wrap up, I'd also like to make sure all your questions have been addressed today.`,
+
+    // After providing the resolution
+    furtherAssistance: `I hope this helps clarify things for you. Is there anything else I can assist you with today?`,
+  },
+
+  closings: {
+    // General closing
+    standard: `It was a pleasure assisting you today. Thank you for choosing TD Insurance. If you have a moment, I'd appreciate your feedback through the short survey following our conversation. Take care and have a wonderful rest of your day!`,
+
+    // Following a difficult claim
+    difficultClaim: `I appreciate you taking the time to connect with us today, especially given the circumstances. I hope I was able to provide some clarity regarding your next steps. If you'd like to share feedback about your chat experience, a short survey will follow our conversation. Please take care.`,
+
+    // Customer expresses appreciation
+    customerThanks: `You're most welcome! I'm glad I could assist you today. If you have a moment to share your experience through the survey following our chat, your feedback would be greatly appreciated. Thank you for choosing TD Insurance!`,
+  },
+};
